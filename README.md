@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0049-group-anagrams) |
 | [0168-excel-sheet-column-title](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0168-excel-sheet-column-title) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0141-linked-list-cycle) |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0013-roman-to-integer) |
 | [0168-excel-sheet-column-title](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0202-happy-number) |
