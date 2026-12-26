@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3115-maximum-prime-difference](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3115-maximum-prime-difference) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3731-find-missing-elements](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2395-find-subarrays-with-equal-sum](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3842-toggle-light-bulbs](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/3842-toggle-light-bulbs) |
 ## Brainteaser
 |  |
 | ------- |
