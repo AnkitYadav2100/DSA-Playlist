@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0175-combine-two-tables) |
 | [0197-rising-temperature](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0197-rising-temperature) |
 | [0577-employee-bonus](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0577-employee-bonus) |
+| [0596-classes-with-at-least-5-students](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/0620-not-boring-movies) |
 | [1075-project-employees-i](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/1075-project-employees-i) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/AnkitYadav2100/DSA-Playlist/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
